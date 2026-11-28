@@ -9,10 +9,11 @@ public class trees1
 
         Node(int data)
         {
-            this.data=data;
-            this.left=null;
-            this.right=null;
+            this.data = data;
+            this.left = null;
+            this.right = null;
         }
+        
     }
 
     public static class binaryTree
@@ -38,10 +39,7 @@ public class trees1
         int nodes[]={1,2,4,-1,-1,5,-1,-1,3,-1,6,-1,-1};
         binaryTree bt=new binaryTree();
         Node resultTree=bt.buildTree(nodes);
-        for(int i=0;i<nodes.length;i++)
-        {
-
-        }
+        
         System.out.println(resultTree.right.right.data);
 
     }
