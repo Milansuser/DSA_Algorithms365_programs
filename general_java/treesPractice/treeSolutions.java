@@ -7,6 +7,9 @@ public class treeSolutions
         treeNode leftChild=new treeNode(20);
         treeNode rightChild=new treeNode(30);
 
+        root.left=leftChild;
+        root.right=rightChild;
+
 
     }
 }
