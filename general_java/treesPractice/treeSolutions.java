@@ -16,5 +16,7 @@ public class treeSolutions
         root.right.left=new treeNode(60);
         root.right.right=new treeNode(70);
 
+        System.out.println(root.data);
+
     }
 }
