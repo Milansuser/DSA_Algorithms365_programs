@@ -4,12 +4,17 @@ public class treeSolutions
 {
     static void main(String[] args) {
         treeNode root=new treeNode(10);
-        treeNode leftChild=new treeNode(20);
-        treeNode rightChild=new treeNode(30);
 
-        root.left=leftChild;
-        root.right=rightChild;
+        // children of root
+        root.left=new treeNode(20);
+        root.right=new treeNode(30);
 
+        // children of first left child of root
+        root.left.left=new treeNode(40);
+        root.left.right=new treeNode(50);
+
+        root.right.left=new treeNode(60);
+        root.right.right=new treeNode(70);
 
     }
 }
