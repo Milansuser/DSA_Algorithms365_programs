@@ -16,28 +16,54 @@ public class treeSolutions
         root.right.left=new treeNode(60);
         root.right.right=new treeNode(70);
 
-
-
         return root;
     }
 
-    public static void printNodes(treeNode root)
+    public static void preOrderTraversal(treeNode root)
     {
         if(root==null)
         {
             return;
         }
         System.out.println(root.data);
-        printNodes(root.left);
-        printNodes(root.right);
+        preOrderTraversal(root.left);
+        preOrderTraversal(root.right);
 
+    }
+
+    public static void inOrderTraversal(treeNode root)
+    {
+        if(root==null)
+        {
+            return;
+        }
+        inOrderTraversal(root.left);
+        System.out.println(root.data);
+        inOrderTraversal(root.right);
+    }
+
+    public static void postOrderTraversal(treeNode root)
+    {
+        if(root==null)
+        {
+            return;
+        }
+
+        postOrderTraversal(root.left);
+        postOrderTraversal(root.right);
+        System.out.println(root.data);
     }
     static void main(String[] args)
     {
         treeNode root=createBinaryTree();
-
-        printNodes(root);
-
-
+        System.out.println();
+        System.out.println("PreOrder Traversal");
+        preOrderTraversal(root);
+        System.out.println();
+        System.out.println("inOrder Traversal");
+        inOrderTraversal(root);
+        System.out.println();
+        System.out.println("PostOrder Traversal");
+        postOrderTraversal(root);
     }
 }
