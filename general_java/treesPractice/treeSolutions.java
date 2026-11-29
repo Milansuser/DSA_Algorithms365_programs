@@ -16,14 +16,28 @@ public class treeSolutions
         root.right.left=new treeNode(60);
         root.right.right=new treeNode(70);
 
-        System.out.println(root.data);
+
 
         return root;
+    }
+
+    public static void printNodes(treeNode root)
+    {
+        if(root==null)
+        {
+            return;
+        }
+        System.out.println(root.data);
+        printNodes(root.left);
+        printNodes(root.right);
+
     }
     static void main(String[] args)
     {
         treeNode root=createBinaryTree();
-        System.out.println(root.data);
+
+        printNodes(root);
+
 
     }
 }
