@@ -2,7 +2,7 @@ package general_java.treesPractice;
 
 public class treeSolutions
 {
-    static void main(String[] args) {
+    public static treeNode createBinaryTree(){
         treeNode root=new treeNode(10);
 
         // children of root
@@ -16,6 +16,13 @@ public class treeSolutions
         root.right.left=new treeNode(60);
         root.right.right=new treeNode(70);
 
+        System.out.println(root.data);
+
+        return root;
+    }
+    static void main(String[] args)
+    {
+        treeNode root=createBinaryTree();
         System.out.println(root.data);
 
     }
