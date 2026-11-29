@@ -1,6 +1,6 @@
 package general_java.treesPractice;
 
-public class trees2 {
+public class treesAlgorithmsFirst {
     public static class Node {
         int data;
         Node left;
