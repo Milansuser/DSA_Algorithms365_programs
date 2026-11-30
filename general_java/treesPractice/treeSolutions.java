@@ -131,12 +131,32 @@ public class treeSolutions
         int leftSubTree=countLeafNodes(root.left);
         int rightSubTree=countLeafNodes(root.right);
 
-        if(root.left ==null && root.right==null)
+        if(root.left == null && root.right == null)
         {
             totalCount++;
         }
         totalCount=totalCount+leftSubTree+rightSubTree;
         return totalCount;
+    }
+
+    public static int countNonLeafNodes(treeNode root)
+    {
+        if(root==null)
+        {
+            System.out.println("root is nul;");
+            return 0;
+        }
+        int totalCount=0;
+        int leftSubTree=countNonLeafNodes(root.left);
+        int rightSubTree=countNonLeafNodes(root.right);
+        if(root.left!=null && root.right!=null)
+        {
+            totalCount++;
+        }
+        totalCount=totalCount+leftSubTree+rightSubTree;
+
+        return totalCount;
+
     }
 
     static void main(String[] args)
@@ -171,5 +191,9 @@ public class treeSolutions
         System.out.println();
         int totalCount=countLeafNodes(root);
         System.out.println(totalCount);
+
+        System.out.println();
+        int nonLeafCount=countNonLeafNodes(root);
+        System.out.println(nonLeafCount);
     }
 }
