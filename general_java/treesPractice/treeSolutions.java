@@ -113,14 +113,11 @@ public class treeSolutions
             return true;
         }
         boolean leftSubTree=findKeyInTree(root.left,key);
-        if(leftSubTree)
-        {
-            System.out.println("key found in left sub tree");
-            return true;
-        }
+
         boolean rightSubTree=findKeyInTree(root.right,key);
-        boolean resultFound=leftSubTree || rightSubTree;
-        return resultFound;
+
+        boolean isResultFound=leftSubTree || rightSubTree;
+        return isResultFound;
 
     }
 
@@ -150,7 +147,7 @@ public class treeSolutions
         System.out.println("The Max value in the tree is : "+resultNodeMax);
 
         System.out.println();
-        boolean findKey=findKeyInTree(root,70);
+        boolean findKey=findKeyInTree(root,20);
         System.out.println(findKey);
     }
 }
