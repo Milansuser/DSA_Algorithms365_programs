@@ -121,6 +121,8 @@ public class treeSolutions
 
     }
 
+    
+
     static void main(String[] args)
     {
         treeNode root=createBinaryTree();
@@ -147,7 +149,7 @@ public class treeSolutions
         System.out.println("The Max value in the tree is : "+resultNodeMax);
 
         System.out.println();
-        boolean findKey=findKeyInTree(root,20);
+        boolean findKey=findKeyInTree(root,40);
         System.out.println(findKey);
     }
 }
