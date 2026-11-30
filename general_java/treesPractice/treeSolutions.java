@@ -121,8 +121,23 @@ public class treeSolutions
 
     }
 
+    public static int countLeafNodes(treeNode root)
+    {
+        if(root==null)
+        {
+            return 0;
+        }
+        int totalCount=0;
+        int leftSubTree=countLeafNodes(root.left);
+        int rightSubTree=countLeafNodes(root.right);
 
-    
+        if(root.left ==null && root.right==null)
+        {
+            totalCount++;
+        }
+        totalCount=totalCount+leftSubTree+rightSubTree;
+        return totalCount;
+    }
 
     static void main(String[] args)
     {
@@ -152,5 +167,9 @@ public class treeSolutions
         System.out.println();
         boolean findKey=findKeyInTree(root,40);
         System.out.println(findKey);
+
+        System.out.println();
+        int totalCount=countLeafNodes(root);
+        System.out.println(totalCount);
     }
 }
