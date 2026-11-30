@@ -3,5 +3,6 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/general_java/singlyLinkedList" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/general_java/treesPractice" vcs="Git" />
   </component>
 </project>
