@@ -159,6 +159,46 @@ public class treeSolutions
 
     }
 
+    public static int sumOfLeafNodes(treeNode root)
+    {
+        if(root==null)
+        {
+            return 0;
+        }
+        int sumOfLeaf=0;
+
+        int leftSubTree=sumOfLeafNodes(root.left);
+        int rightSubTree=sumOfLeafNodes(root.right);
+
+        if(root.left ==null && root.right ==null)
+        {
+            sumOfLeaf+=root.data;
+        }
+        sumOfLeaf=sumOfLeaf+leftSubTree+rightSubTree;
+        return sumOfLeaf;
+
+    }
+
+    // Find the number of nodes in the left subtree
+    public static int getCountOfLeftSubtree(treeNode root)
+    {
+        if(root==null)
+        {
+            return 0;
+        }
+        int totalCount=0;
+        int leftSubTreeCount=getCountOfLeftSubtree(root.left);
+        if(root.left!=null){
+            System.out.println(root.left.data);
+            totalCount++;
+        }
+        totalCount=totalCount+leftSubTreeCount;
+
+        return totalCount;
+
+    }
+
+
     static void main(String[] args)
     {
         treeNode root=createBinaryTree();
@@ -195,5 +235,13 @@ public class treeSolutions
         System.out.println();
         int nonLeafCount=countNonLeafNodes(root);
         System.out.println(nonLeafCount);
+
+        System.out.println();
+        int sumOfLeaf=sumOfLeafNodes(root);
+        System.out.println("Sum of the leaf nodes are: "+sumOfLeaf);
+
+        System.out.println();
+        int countLeftSubtree=getCountOfLeftSubtree(root);
+        System.out.println(countLeftSubtree);
     }
 }
