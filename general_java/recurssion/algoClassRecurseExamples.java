@@ -1,5 +1,5 @@
 package general_java.recurssion;
-
+import java.util.*;
 public class algoClassRecurseExamples {
     /*public static void printValuesFrom0ToN(int number){
         if (number < 0) {
@@ -59,6 +59,24 @@ public class algoClassRecurseExamples {
         return onePrev+secPrev;
     }
 
+    static int stepWaysMemorization(int n ,int[] array)
+    {
+        if(n<=1)
+        {
+            return n;
+        }
+        if(array[n]!=-1)
+        {
+            return array[n];
+        }
+        int waysFromOneBelow = stepWaysMemorization(n - 1, array);
+        int waysFromTwoBelow = stepWaysMemorization(n - 2, array);
+        int totalWays = waysFromOneBelow + waysFromTwoBelow;
+
+        array[n]=totalWays;
+        return totalWays;
+    }
+
     static void main(String[] args) {
         /*int n=10;
         printValuesFrom0ToN(n);
@@ -70,8 +88,13 @@ public class algoClassRecurseExamples {
         /*int res=fib(n);
         System.out.println("fib: "+res);*/
 
-        int resStep=stepWays(n);
+        /*int resStep=stepWays(n);
         System.out.println("ways: "+resStep);
+*/
+        int array[]=new int[n+1];
+        Arrays.fill(array,-1);
+        int stepWaysMEMO=stepWaysMemorization(n,array);
+        System.out.println(stepWaysMEMO);
 
         /*int count=5;
         recersivePrint(count);*/
