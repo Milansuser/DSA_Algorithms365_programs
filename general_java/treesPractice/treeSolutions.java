@@ -53,6 +53,77 @@ public class treeSolutions
         postOrderTraversal(root.right);
         System.out.println(root.data);
     }
+
+    public static int countNumOfNodes(treeNode root)
+    {
+        if(root==null)
+        {
+            return 0;
+        }
+        int myCount=1;
+        int leftSubTreeCount=countNumOfNodes(root.left);
+        int rightSubTree=countNumOfNodes(root.right);
+        int totalCount=leftSubTreeCount+rightSubTree+myCount;
+
+        return totalCount;
+    }
+
+    public static int findMinimumValue(treeNode root)
+    {
+        if(root==null)
+        {
+            return Integer.MAX_VALUE;
+        }
+
+        int leftSubTree=findMinimumValue(root.left);
+        int rightSubTree=findMinimumValue(root.right);
+
+        int min=Math.min(leftSubTree,rightSubTree);
+        min=Math.min(root.data,min);
+
+        return min;
+
+    }
+
+    public static int findMaxValue(treeNode root)
+    {
+        if(root==null)
+        {
+            return Integer.MIN_VALUE;
+        }
+
+        int leftSubTree=findMaxValue(root.left);
+        int rightSubTree=findMaxValue(root.right);
+
+        int max=Math.max(leftSubTree,rightSubTree);
+        max=Math.max(max,root.data);
+
+        return max;
+    }
+
+    public static boolean findKeyInTree(treeNode root, int key)
+    {
+        if(root==null)
+        {
+            return false;
+        }
+        if(root.data==key)
+        {
+            System.out.println("key found in a root node");
+            return true;
+        }
+        boolean leftSubTree=findKeyInTree(root.left,key);
+        if(leftSubTree)
+        {
+            System.out.println("key found in left sub tree");
+            return true;
+        }
+        boolean rightSubTree=findKeyInTree(root.right,key);
+        boolean resultFound=leftSubTree || rightSubTree;
+        return resultFound;
+
+    }
+
     static void main(String[] args)
     {
         treeNode root=createBinaryTree();
@@ -65,5 +136,21 @@ public class treeSolutions
         System.out.println();
         System.out.println("PostOrder Traversal");
         postOrderTraversal(root);
+
+        System.out.println();
+        int totalNodes=countNumOfNodes(root);
+        System.out.println("Total Number of Nodes: "+totalNodes);
+
+        System.out.println();
+        int resultNode=findMinimumValue(root);
+        System.out.println("The smallest value in the tree is : "+resultNode);
+
+        System.out.println();
+        int resultNodeMax=findMaxValue(root);
+        System.out.println("The Max value in the tree is : "+resultNodeMax);
+
+        System.out.println();
+        boolean findKey=findKeyInTree(root,70);
+        System.out.println(findKey);
     }
 }
