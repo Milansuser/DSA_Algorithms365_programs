@@ -34,6 +34,23 @@ public class algoClassRecurseExamples {
         return onePrev+secPrev;
     }
 
+    static int fibWithMemorization(int n,int array[])
+    {
+        if(n<=1)
+        {
+            return n;
+        }
+        if(array[n]!=-1)
+        {
+            return array[n];
+        }
+        int onePrev=fibWithMemorization(n-1,array);
+        int twoPrev=fibWithMemorization(n-2,array);
+        int finalResult=onePrev+twoPrev;
+        array[n]=finalResult;
+        return finalResult;
+    }
+
     public static void recersivePrint(int count)
     {
         if(count==0)
@@ -95,6 +112,9 @@ public class algoClassRecurseExamples {
         Arrays.fill(array,-1);
         int stepWaysMEMO=stepWaysMemorization(n,array);
         System.out.println(stepWaysMEMO);
+
+        int fibResult=fibWithMemorization(n,array);
+        System.out.println(fibResult);
 
         /*int count=5;
         recersivePrint(count);*/
