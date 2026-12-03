@@ -1,4 +1,4 @@
-package general_java.LinkedListBySantoshSir;
+package general_java.LinkedListByStack;
 
 public class Node
 {
