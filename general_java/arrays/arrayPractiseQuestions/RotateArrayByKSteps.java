@@ -8,18 +8,23 @@ public class RotateArrayByKSteps
     public static void rotateArrayByKSteps(int []array,int key)
     {
         int place=0;
+        //empty new array
         int[] var =new int[array.length];
+
         for(int element=array.length-key;element<array.length;element++)
         {
             var[place]=array[element];
             place++;
         }
+
+        // to copy all the remaining elements to new array only
         for(int remaining=0;remaining<array.length-key;remaining++)
         {
             var[place]=array[remaining];
             place++;
         }
 
+        //print the array
         for(int i=0;i<array.length;i++)
         {
             System.out.print(var[i]+" ");
