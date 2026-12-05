@@ -51,8 +51,10 @@ public class StackLL
             System.out.println("position is invalid");
             return -1;
         }
+
         Node temp=top; // --> top address to temp
         int count=1;
+
         while(temp!=null && count<position)
         {
             temp=temp.next;

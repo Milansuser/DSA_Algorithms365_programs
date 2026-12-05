@@ -1,13 +1,13 @@
 package general_java.Queues;
 
-public class QueueArray
+public class QueueMain
 {
     int size;
     int front;
     int rear;
     int[] queue;
 
-    QueueArray(int size)
+    QueueMain(int size)
     {
         this.size=size;
         front=-1;
@@ -50,11 +50,11 @@ public class QueueArray
         return rear==size-1;
     }
 
-    // first Element
+    // first Element --> peek
     public int first()
     {
         if(isEmpty()){
-            System.out.println("queue is emoty");
+            System.out.println("queue is empty");
             return -1;
         }
         return queue[front+1];
@@ -86,9 +86,5 @@ public class QueueArray
         }
         System.out.println("Rear");
     }
-
-
-
-
 
 }
