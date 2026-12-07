@@ -59,7 +59,7 @@ public class QueueLL
         // Step - 1 : check isEmpty
         if(isEmpty())
         {
-            System.out.println("Queue is emoty");
+            System.out.println("Queue is empty");
             return -1;
         }
 
@@ -77,6 +77,42 @@ public class QueueLL
 
         return value;
     }
+
+    // Peek
+    public int peek()
+    {
+        if(isEmpty())
+        {
+            System.out.println("queue is empty");
+            return -1;
+        }
+        return front.data; // first valid element
+    }
+
+    // Display
+    public void display()
+    {
+        if(isEmpty())
+        {
+            System.out.println("queue is empty");
+            return;
+        }
+
+        Node temp=front;
+        System.out.print("front --> ");
+
+        while(temp!=null)
+        {
+            System.out.print(temp.data);
+            if(temp.next!=null)
+            {
+                System.out.print(" --> ");
+            }
+            temp=temp.next;
+        }
+        System.out.print(" <- Rear ");
+    }
+
 
 
 }
