@@ -155,7 +155,7 @@ public class DQArray
         int i=front;
         while(true)
         {
-            System.out.println(dequeue[i]+" ");
+            System.out.print(dequeue[i]+" ");
             if(i==rear)
             {
                 break;
