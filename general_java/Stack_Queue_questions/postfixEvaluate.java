@@ -63,16 +63,17 @@ public class postfixEvaluate
         return stack[top];
     }
 
-    boolean isOperator(String t)
+    /*boolean isOperator(String t)
     {
         return t.equals("+") || t.equals("-") || t.equals("*") || t.equals("/");
-    }
+    }*/
 
     int evaluate(String[] tokens)
     {
         for(String t : tokens)
         {
-            if(isOperator(t))
+            //if(isOperator(t))
+            if(t.equals("+") || t.equals("-") || t.equals("*") || t.equals("/"))
             {
                 int b=pop();   // right operand first
                 int a=pop();   // then left operand

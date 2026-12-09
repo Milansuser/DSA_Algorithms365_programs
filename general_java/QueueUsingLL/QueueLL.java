@@ -6,7 +6,6 @@ package general_java.QueueUsingLL;
 // TC: Enqueue --> O(1) , Dequeue --> O(1) , ifEmpty --> O(1) , display --> O(n)
 // SC: one Node uses O(1) therefore total space used is O(n)
 
-
 public class QueueLL
 {
     Node front; // sets to null by jvm
