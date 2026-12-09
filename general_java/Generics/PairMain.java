@@ -7,7 +7,5 @@ public class PairMain
         System.out.println("Key is: "+pair.getKey());
         System.out.println("Value is: "+pair.getValue());
 
-
-
     }
 }
