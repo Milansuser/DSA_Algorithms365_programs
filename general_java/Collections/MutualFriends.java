@@ -24,12 +24,14 @@ public class MutualFriends
             }
         }
 
-
+        System.out.println(FriendsList1.size());
+        System.out.println(FriendsList2.size());
         return mutualFriends;
 
     }
 
-    static ArrayList<String> getMutualFriendsV2(ArrayList<String> FriendsList1, ArrayList<String> FriendsList2) {
+    static ArrayList<String> getMutualFriendsV2(ArrayList<String> FriendsList1, ArrayList<String> FriendsList2)
+    {
         ArrayList<String> mutualFriends = new ArrayList<String>();
         for (String friend : FriendsList1) {
             for (String friend2 : FriendsList2) {
@@ -46,6 +48,7 @@ public class MutualFriends
         ArrayList<String> mutualFriends = new ArrayList<String>();
 
         // Hash Set
+
         HashSet<String> listOneSet=new HashSet<String>();
 
         for (String name : FriendsList1)
@@ -65,7 +68,7 @@ public class MutualFriends
     static ArrayList<String> getMutualFriendsSuperFast(ArrayList<String> FriendsList1, ArrayList<String> FriendsList2) {
         ArrayList<String> mutualFriends = new ArrayList<String>();
 
-        // Hash Set
+        // Hash Map
         HashMap<String,Integer> listOneMap=new HashMap<String,Integer>();
 
         for (String name : FriendsList1)
@@ -105,11 +108,11 @@ public class MutualFriends
         System.out.println(mutualFriends);
 
         System.out.println();
-        ArrayList<String> getMutualFriendsV2=getMutualFriends(list1,list2);
+        ArrayList<String> getMutualFriendsV2=getMutualFriendsV2(list1,list2);
         System.out.println(getMutualFriendsV2);
 
         System.out.println();
-        ArrayList<String> getMutualFriendsFast=getMutualFriends(list1,list2);
+        ArrayList<String> getMutualFriendsFast=getMutualFriendsFast(list1,list2);
         System.out.println(getMutualFriendsFast);
 
         System.out.println();
