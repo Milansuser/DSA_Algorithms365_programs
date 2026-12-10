@@ -9,15 +9,15 @@ public class FindDuplicates {
         HashSet<Integer> seen = new HashSet<>();
         HashSet<Integer> duplicates = new HashSet<>();
 
-        for (int num : numbers)
-        {
-            // seen.add() returns false if num was already seen
-            // duplicates.add() returns true only the first time
-            if (!seen.add(num) && duplicates.add(num))
-            {
-                System.out.println(num);
+        for (int num : numbers) {
+            if (seen.contains(num)) {
+                duplicates.add(num);   // seen before, so it is a duplicate
+            } else {
+                seen.add(num);         // first time, so remember it
             }
         }
+
+        System.out.println(duplicates);
     }
 
     public static void main(String[] args) {
