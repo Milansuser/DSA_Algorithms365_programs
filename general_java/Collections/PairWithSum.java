@@ -1,22 +1,21 @@
 package general_java.Collections;
 
 import java.util.HashSet;
-
+// 2
 public class PairWithSum {
 
     static boolean hasPairWithSum(int[] numbers, int target) {
         HashSet<Integer> seen = new HashSet<>();
 
         for (int num : numbers) {
-            int partner = target - num;                 // number needed to reach target
+            int needed = target - num;
 
-            if (seen.contains(partner)) {               // have we seen it before?
-                System.out.println("Pair: " + partner + " + " + num + " = " + target);
+            if (seen.contains(needed)) {
                 return true;
             }
-            seen.add(num);                              // remember this number
+            seen.add(num);
         }
-        return false;                                   // no pair found
+        return false;
     }
 
     public static void main(String[] args) {

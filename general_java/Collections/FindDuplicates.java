@@ -1,10 +1,9 @@
 package general_java.Collections;
 
 import java.util.HashSet;
-
+// 4
 public class FindDuplicates {
 
-    // Finds and prints all duplicate values in the array
     static void printDuplicates(int[] numbers) {
         HashSet<Integer> seen = new HashSet<>();
         HashSet<Integer> duplicates = new HashSet<>();

@@ -1,25 +1,21 @@
 package general_java.Collections;
 
 import java.util.HashSet;
-
+// 3
 public class ThreeSum {
 
     static boolean hasTripletWithSum(int[] numbers, int target) {
 
-        for (int i = 0; i < numbers.length - 2; i++) {
+        for (int i = 0; i < numbers.length; i++) {
+            HashSet<Integer> seen = new HashSet<>();
 
-            HashSet<Integer> seen = new HashSet<>();   // fresh set for each first number
-
-            // Find two more numbers after index i
             for (int j = i + 1; j < numbers.length; j++) {
-
-                int needed = target - numbers[i] - numbers[j];   // third number required
+                int needed = target - numbers[i] - numbers[j];
 
                 if (seen.contains(needed)) {
-                    System.out.println("numbers : " + numbers[i] + ", " + needed + ", " + numbers[j]);
                     return true;
                 }
-                seen.add(numbers[j]);   // remember this number
+                seen.add(numbers[j]);
             }
         }
         return false;
