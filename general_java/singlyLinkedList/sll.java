@@ -59,7 +59,8 @@ public class sll {
         {
             return endNode;
         }
-        else{
+        else
+        {
             Node currNode=this.head;
             while(currNode.next!=null)
             {
@@ -68,10 +69,7 @@ public class sll {
             currNode.next=endNode;
             //walker.next=null;
             return currNode;
-
-
         }
-
     }
 
     public void insertAtAnyPos(int position,int value)
@@ -124,7 +122,8 @@ public class sll {
             System.out.println("linked list is null");
             return false;
         }
-        else{
+        else
+        {
             // int i = 0;
             Node walker=this.head; // walker --> new variable name
             while(walker!=null)
@@ -190,7 +189,8 @@ public class sll {
             this.head=null;
             return;
         }
-        //many nodes
+
+        // many nodes
 
         Node walker=this.head;
         while(walker.next.next!=null){

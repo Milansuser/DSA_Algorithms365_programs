@@ -1,5 +1,6 @@
 package general_java.Collections;
 
+import java.util.HashMap;
 import java.util.HashSet;
 // 4
 public class FindDuplicates {

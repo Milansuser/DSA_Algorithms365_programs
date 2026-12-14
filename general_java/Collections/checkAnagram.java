@@ -9,15 +9,14 @@ public class checkAnagram {
         if (s.length() != t.length()) {
             return false;
         }
+        System.out.println("------------------------------------");
 
         Map<Character, Integer> count = new HashMap<>();
 
-        // Count each character in the first string
         for (char c : s.toCharArray()) {
             count.put(c, count.getOrDefault(c, 0) + 1);
         }
 
-        // Subtract using the second string
         for (char c : t.toCharArray()) {
             int remaining = count.getOrDefault(c, 0);
             if (remaining == 0) {
@@ -35,3 +34,5 @@ public class checkAnagram {
         System.out.println(isAnagram("aab", "abb"));
     }
 }
+
+// add it to anagram

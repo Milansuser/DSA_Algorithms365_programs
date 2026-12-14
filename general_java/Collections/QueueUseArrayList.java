@@ -36,7 +36,7 @@ public class QueueUseArrayList {
         int popItem = queueList.get(front);
         front++;
 
-        if (front == queueList.size())   // everything has been removed
+        if (front == queueList.size())
         {
             queueList.clear();
             front = 0;

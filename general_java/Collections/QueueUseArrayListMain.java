@@ -10,10 +10,16 @@ public class QueueUseArrayListMain {
         q.push(30);
         q.push(40);
 
-
         System.out.println("POP: "+q.pop());
         q.push(40);
         System.out.println(q.peek());
+        System.out.println(q.pop());
+        System.out.println(q.pop());
+
+        System.out.println(q.peek());
+
+
+
 
     }
 }
