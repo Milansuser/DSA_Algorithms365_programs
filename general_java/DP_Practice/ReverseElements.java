@@ -9,8 +9,11 @@ public class ReverseElements {
             return;
         }
 
+        //System.out.println(array[iterator]+" "); // --> prints the exact order
+
         printReverseInArray(array,iterator+1);
-        System.out.println(array[iterator]+" ");
+
+        System.out.println(array[iterator]+" "); // --> prints the reverse order
     }
     static void main(String[] args) {
         int []array={1,2,3,4,5};
