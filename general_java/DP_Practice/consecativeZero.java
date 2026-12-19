@@ -9,9 +9,7 @@ public class consecativeZero {
             return;
         }
 
-
         printBinaryConsecativeOne((n-1), 0, Str + "0");
-
 
         if(lastnumber == 0){
 
